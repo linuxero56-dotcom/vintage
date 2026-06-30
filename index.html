@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage Threads - Timeless Style</title>
+    <meta name="description" content="Discover our curated collection of vintage clothing for men and women.">
+    <style>
+        /* ==================== RESET & BASE ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ==================== LAYOUT ==================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ==================== HEADER ==================== */
+header {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #e5e5e5;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #1a1a1a;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #6b7280;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #1a1a1a;
+}
+
+/* Mobile nav */
+.mobile-nav {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    nav.desktop-nav {
+        display: none;
+    }
+    .mobile-nav {
+        display: flex;
+        gap: 1rem;
+    }
+    .mobile-nav a {
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: #6b7280;
+    }
+}
+
+/* ==================== HERO ==================== */
+.hero {
+    text-align: center;
+    padding: 6rem 1rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #1a1a1a;
+    line-height: 1.1;
+}
+
+.hero p {
+    font-size: 1.125rem;
+    color: #6b7280;
+    margin-top: 1.5rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 2.5rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 0.375rem;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #333333;
+}
+
+@media (min-width: 640px) {
+    .hero {
+        padding: 8rem 1rem;
+    }
+    .hero h1 {
+        font-size: 3.75rem;
+    }
+}
+
+/* ==================== PRODUCT SECTIONS ==================== */
+.section {
+    padding: 4rem 1rem;
+}
+
+.section-alt {
+    background-color: #f9fafb;
+}
+
+.section-title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #1a1a1a;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 640px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ==================== PRODUCT CARD ==================== */
+.product-card {
+    cursor: pointer;
+}
+
+.product-image {
+    aspect-ratio: 3 / 4;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background-color: #f3f4f6;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    margin-top: 1rem;
+}
+
+.product-name {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #1a1a1a;
+}
+
+.product-price {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-top: 0.25rem;
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    border-top: 1px solid #e5e5e5;
+    background-color: #ffffff;
+    padding: 3rem 1rem;
+}
+
+footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 640px) {
+    footer .container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+.footer-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.footer-links a {
+    font-size: 0.875rem;
+    color: #6b7280;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #1a1a1a;
+}
+
+.copyright {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header>
+        <div class="container">
+            <a href="#home" class="logo">Vintage Threads</a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#men">Men</a></li>
+                    <li><a href="#women">Women</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <nav class="mobile-nav">
+                <a href="#home">Home</a>
+                <a href="#men">Men</a>
+                <a href="#women">Women</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== HERO ==================== -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Timeless Style, Vintage Soul</h1>
+            <p>Discover our curated collection of vintage clothing for men and women.</p>
+            <a href="#men" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- ==================== MEN ==================== -->
+    <section id="men" class="section">
+        <div class="container">
+            <h2 class="section-title">For Him</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="Oversized Vintage Denim Jacket Men 90s Boxy Fit Washed Indigo Streetwear.jpeg" alt="Retro Denim Jacket" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Retro Denim Jacket</h3>
+                        <p class="product-price">$89.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1542272454315-4c01d7abdf4a?auto=format&fit=crop&w=600&q=80" alt="Classic Leather Boots" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Classic Leather Boots</h3>
+                        <p class="product-price">$120.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="camisa.jpeg" alt="Vintage Plaid Shirt" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Vintage Plaid Shirt</h3>
+                        <p class="product-price">$55.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="Ted - Lower waist corduroy trousers _ beige - beige _ 44.jpeg" alt="Corduroy Trousers" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Corduroy Trousers</h3>
+                        <p class="product-price">$75.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WOMEN ==================== -->
+    <section id="women" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">For Her</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="pin floral frock.jpeg" alt="Floral Midi Dress" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Floral Midi Dress</h3>
+                        <p class="product-price">$68.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1564257631407-4deb1f99d992?auto=format&fit=crop&w=600&q=80" alt="Silk Blouse" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Silk Blouse</h3>
+                        <p class="product-price">$52.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="buzito.jpeg" alt="Wool Cardigan" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wool Cardigan</h3>
+                        <p class="product-price">$85.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="pollera.jpeg" alt="High-Waist Skirt" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">High-Waist Skirt</h3>
+                        <p class="product-price">$48.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="contact">
+        <div class="container">
+            <p class="copyright">&copy; 2026 Vintage Threads. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
